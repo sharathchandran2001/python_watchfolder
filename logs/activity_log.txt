@@ -1,0 +1,6 @@
+[2025-11-09 13:30:25] Service started - Watching: D:\RPA-Projects\python_watchfolder\WatchFolder
+[2025-11-09 13:31:57] File processed and moved: test.json
+[2025-11-09 13:34:33] File processed and moved: test_1.json
+[2025-11-09 13:34:50] File processed and moved: test_2.json
+[2025-11-09 13:34:51] File processed and moved: test_3.json
+[2025-11-09 13:34:52] File processed and moved: test_4.json
